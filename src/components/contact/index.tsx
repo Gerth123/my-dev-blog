@@ -6,8 +6,6 @@ import styles from './contact.module.css';
 const EMAIL = 'kontakt@robin-gerth.de';
 const PROFILE_URL = 'https://linkedin.com/in/robin-gerth-47100031b/';
 
-const ALT_CONTACT = false;
-
 export default function Contact(): ReactNode {
   const mailIcon = useBaseUrl('/img/contact/mail.svg');
   const linkedinIcon = useBaseUrl('/img/contact/linkedin.svg');
@@ -16,27 +14,13 @@ export default function Contact(): ReactNode {
       <div className={styles.content}>
         <div>
           <h2 className={styles.heading}>Contact me</h2>
-          {ALT_CONTACT ? (
-            <>
-              <p className={styles.intro}>
-                Feel free to reach out if you want to talk about tech or have a project in mind:
-              </p>
-              <ul className={styles.points}>
-                <li>I bring experience with e-commerce systems, CI/CD pipelines and AI integration.</li>
-                <li>I enjoy teams that value clean code, automation and security.</li>
-              </ul>
-            </>
-          ) : (
-            <>
-              <p className={styles.intro}>
-                Feel free to reach out if you want to talk about tech or have a project in mind:
-              </p>
-              <ul className={styles.points}>
-                <li>I work on e-commerce systems, CI/CD pipelines and AI integration.</li>
-                <li>I care about clean code, automation and security.</li>
-              </ul>
-            </>
-          )}
+          <p className={styles.intro}>
+            Feel free to reach out if you want to talk about tech or have a project in mind:
+          </p>
+          <ul className={styles.points}>
+            <li>I work on e-commerce systems, CI/CD pipelines and AI integration.</li>
+            <li>I care about clean code, automation and security.</li>
+          </ul>
         </div>
 
         <div>
